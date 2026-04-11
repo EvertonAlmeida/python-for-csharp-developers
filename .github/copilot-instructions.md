@@ -31,6 +31,7 @@ Each lesson folder (`01-variables-and-types/`, `02-functions/`, etc.) is self-co
 - `EXERCISES.md` — Hands-on practice tasks. They state what to build and hint at concepts, but don't give answers.
 - `practice.py` — Committed. Starter file with function stubs matching each exercise in `EXERCISES.md`. Must stay in sync with the exercises.
 - `solution.py` — Gitignored. Where the learner writes their own answers. Never committed.
+- `test_exercises.py` — Committed (starting with lesson 02). pytest tests that verify each exercise. Imports from `solution.py` first and falls back to `practice.py`. Tests cover pure functions only.
 
 Other key files: `journal/` folder (learning reflections, one file per session), `LICENSE` (MIT), `.markdownlint.json` (linting rules), `.gitignore`.
 

@@ -2,7 +2,16 @@
 
 Practice writing Python functions. Focus on clean signatures, type hints, and separating logic from I/O.
 
-**How to work on these:** Open [practice.py](practice.py) — it already contains function stubs for each exercise. Implement them there (or copy it to `solution.py` if you want a private copy, which is gitignored).
+**How to work on these:** Copy [practice.py](practice.py) to `solution.py` (gitignored, stays private) and implement the functions there.
+
+**How to verify your work:** This lesson includes a [test_exercises.py](test_exercises.py) file with pytest tests that check each function. Once you've set up pytest (see [00-setup](../00-setup/#virtual-environments-and-pytest-optional-recommended)), run:
+
+```bash
+cd 02-functions
+pytest
+```
+
+Tests will fail at first — that's expected. Your job is to turn them green, one exercise at a time. If you get stuck, read the failing test to understand what the function is expected to do.
 
 ## Exercise 1: Temperature converter
 

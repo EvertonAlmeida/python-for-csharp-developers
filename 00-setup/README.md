@@ -82,11 +82,44 @@ The extension gives you IntelliSense, inline type checking, debugging, and one-c
 
 If you prefer something closer to Visual Studio, [**PyCharm Community Edition**](https://www.jetbrains.com/pycharm/download/) is free and more full-featured.
 
-## What about virtual environments and pip?
+## Virtual environments and pytest (optional, recommended)
 
-You don't need them yet. The early lessons only use Python's standard library — no external packages. When we get to lessons that require `pip install`, we'll introduce virtual environments properly.
+Starting with lesson 02, each lesson includes pytest-based tests that verify your exercise implementations. To run them, you'll need pytest installed — and the right way to do that in Python is inside a **virtual environment**.
 
-If you're curious, a virtual environment in Python is roughly equivalent to keeping your project's dependencies scoped (like `packages.config` or `PackageReference` in .NET) instead of installing everything globally.
+A virtual environment keeps a project's dependencies scoped to the project itself, instead of installing them globally on your machine. It's roughly the equivalent of `PackageReference` in .NET or `node_modules` in Node.js.
+
+### One-time setup (from the repo root)
+
+```bash
+# Create a virtual environment
+python3 -m venv .venv
+
+# Activate it
+source .venv/bin/activate        # macOS / Linux
+.venv\Scripts\activate           # Windows
+
+# Install pytest
+pip install -r requirements.txt
+```
+
+Your terminal prompt should now show `(.venv)` at the start — that means you're inside the environment.
+
+### Run the tests
+
+```bash
+cd 02-functions
+pytest
+```
+
+You should see a bunch of failing tests at first. That's the point — the tests verify the exercise functions, which haven't been implemented yet. Once you fill in `solution.py` (see the lesson for details), tests will start going green.
+
+### When you're done
+
+```bash
+deactivate
+```
+
+This exits the virtual environment. The `.venv/` folder stays on disk; next time you just re-activate it.
 
 ## You're ready
 

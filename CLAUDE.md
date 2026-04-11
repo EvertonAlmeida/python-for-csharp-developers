@@ -35,6 +35,7 @@ python-for-csharp-developers/
 ├── .gitignore                         # Python, IDE, and OS ignores
 ├── LICENSE                            # MIT license
 ├── README.md                          # Repo overview, who it's for, how to use it
+├── requirements.txt                   # Python dependencies (pytest)
 ├── journal/
 │   ├── README.md                      # Journal index — links to all entries
 │   └── day-NNN.md                     # One file per learning session
@@ -49,7 +50,8 @@ python-for-csharp-developers/
 │   ├── README.md
 │   ├── EXERCISES.md
 │   ├── practice.py
-│   └── solution.py
+│   ├── solution.py                    # Gitignored
+│   └── test_exercises.py              # pytest tests (committed)
 ├── 03-collections/
 │   └── ...
 └── (future lessons follow the same pattern)
@@ -73,8 +75,17 @@ Each lesson folder follows this structure:
   - NOT give the answer
 - **practice.py** — Committed. A starter file with function stubs matching each exercise in `EXERCISES.md`. Visitors to the repo see this and can use it as a starting point. Must stay in sync with the exercises.
 - **solution.py** — Gitignored. Where the learner writes their own answers. Never committed — solutions stay private.
+- **test_exercises.py** — Committed (starting with lesson 02). pytest tests that verify each exercise function. Imports from `solution.py` first and falls back to `practice.py` if solution doesn't exist yet, so tests always run and always start red until the learner implements the exercises.
 
-**Important:** When adding or changing exercises, always update the corresponding `practice.py` stubs so the two stay in sync. Every lesson folder must have exactly two `.py` files: `practice.py` and `solution.py`.
+**Important:** When adding or changing exercises, always update both `practice.py` stubs and `test_exercises.py` so all three stay in sync (`EXERCISES.md` → `practice.py` → `test_exercises.py`). Every lesson folder must have `practice.py`, `solution.py`, and (starting with lesson 02) `test_exercises.py`.
+
+## Testing philosophy
+
+Tests are part of the learning — pytest is the standard Python testing framework and what the learner would use in any real Python codebase.
+
+- **Pure functions only.** Tests only cover pure functions (input in, value out). I/O-heavy exercises (like those using `input()`) are tested manually by running the script.
+- **Red, then green.** Tests always fail before the learner implements, and turn green one by one as they're solved. That's the point — it's a feedback loop, not a grading system.
+- **Tests tell them *what*, not *how*.** A failing test should describe the expected behavior clearly but never reveal the implementation.
 
 ## Tone
 

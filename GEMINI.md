@@ -44,9 +44,11 @@ python-for-csharp-developers/
 │   ├── README.md
 │   ├── EXERCISES.md
 │   ├── practice.py
-│   └── solution.py
+│   ├── solution.py
+│   └── test_exercises.py              # pytest tests (committed)
 ├── 03-collections/
 │   └── ...
+├── requirements.txt                   # Python dependencies (pytest)
 └── (future lessons follow the same pattern)
 ```
 
@@ -68,8 +70,9 @@ Each lesson folder follows this structure:
   - NOT give the answer
 - **practice.py** — Committed. Starter file with function stubs matching each exercise in `EXERCISES.md`.
 - **solution.py** — Gitignored. Where the learner writes their own answers. Never committed.
+- **test_exercises.py** — Committed (starting with lesson 02). pytest tests that verify each exercise. Imports from `solution.py` first and falls back to `practice.py`.
 
-**Important:** When adding or changing exercises, always update the corresponding `practice.py` stubs so the two stay in sync.
+**Important:** When adding or changing exercises, always update `practice.py` stubs and `test_exercises.py` so all three stay in sync. Tests cover pure functions only — I/O-heavy exercises are tested manually.
 
 ## Tone
 
