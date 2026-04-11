@@ -16,10 +16,11 @@ A hands-on, lesson-by-lesson guide that teaches Python by building on what you a
 
 ## How to use this repo
 
-Each numbered folder is a self-contained lesson:
+Start with [**00-setup**](00-setup/) to get Python installed and running on your machine. Then work through the numbered lessons in order:
 
-| Lesson                                            | Topic             | What you'll learn                              |
+| Folder                                            | Topic             | What you'll learn                              |
 | ------------------------------------------------- | ----------------- | ---------------------------------------------- |
+| [00-setup](00-setup/)                             | Setup             | Install Python, run a file, pick an editor     |
 | [01-variables-and-types](01-variables-and-types/) | Variables & Types | Dynamic typing, type hints, input/output       |
 | [02-functions](02-functions/)                     | Functions         | Parameters, defaults, named args, return types |
 | [03-collections](03-collections/)                 | Collections       | Lists, dicts, tuples, and how they map to C#   |
@@ -29,19 +30,20 @@ Each lesson folder contains:
 
 - **README.md** — The lesson itself, with side-by-side C# and Python comparisons
 - **EXERCISES.md** — Practice tasks to solidify what you learned
-- **.py files** — Working code examples
+- **practice.py** — Starter file with function stubs matching each exercise
+- **solution.py** — Gitignored. Your personal scratch file for implementing the exercises
 
-## Getting started
+## Quick start
 
-You'll need Python 3.10+ installed. That's it. No frameworks, no virtual environments (yet), no pip packages. Just Python and a text editor.
+Already have Python 3.10+? Clone the repo and run the first lesson:
 
 ```bash
-# Check your Python version
-python3 --version
-
-# Run any lesson file
-python3 01-variables-and-types/variables.py
+git clone https://github.com/EvertonAlmeida/python-for-csharp-developers.git
+cd python-for-csharp-developers
+python3 01-variables-and-types/practice.py
 ```
+
+If you don't have Python installed yet, see [00-setup](00-setup/) for a 5-minute walkthrough.
 
 ## The story behind this repo
 

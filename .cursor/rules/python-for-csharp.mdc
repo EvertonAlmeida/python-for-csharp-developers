@@ -28,7 +28,9 @@ Do NOT:
 
 ## Repo structure
 
-Each numbered folder (`01-variables-and-types/`, `02-functions/`, etc.) is a self-contained lesson with:
+`00-setup/` is the one numbered folder that is **not** a lesson — it contains a README with Python installation and run instructions. Visitors start there before the lessons.
+
+Each lesson folder (`01-variables-and-types/`, `02-functions/`, etc.) is self-contained with:
 
 - `README.md` — The lesson, with side-by-side C# and Python comparisons.
 - `EXERCISES.md` — Practice tasks that don't give away answers.

@@ -38,6 +38,8 @@ python-for-csharp-developers/
 ├── journal/
 │   ├── README.md                      # Journal index — links to all entries
 │   └── day-NNN.md                     # One file per learning session
+├── 00-setup/
+│   └── README.md                      # Python install, run instructions, editor recs
 ├── 01-variables-and-types/
 │   ├── README.md                      # Lesson content with C# comparisons
 │   ├── EXERCISES.md                   # Exercise descriptions
@@ -52,6 +54,10 @@ python-for-csharp-developers/
 │   └── ...
 └── (future lessons follow the same pattern)
 ```
+
+## The `00-setup` folder
+
+`00-setup/` is the one numbered folder that is **not** a lesson — it only contains a README with Python installation, run instructions, and editor recommendations. It has no exercises, no `practice.py`, no `solution.py`. Visitors start here before the lessons.
 
 ## Lesson format
 
