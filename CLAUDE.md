@@ -39,6 +39,9 @@ python-for-csharp-developers/
 ├── journal/
 │   ├── README.md                      # Journal index — links to all entries
 │   └── day-NNN.md                     # One file per learning session
+├── notes/                             # Gitignored — personal Python handbook
+│   ├── README.md                      # Notes index
+│   └── *.md                           # One file per topic (slicing, comprehensions, etc.)
 ├── 00-setup/
 │   └── README.md                      # Python install, run instructions, editor recs
 ├── 01-variables-and-types/
@@ -80,6 +83,20 @@ Each lesson folder follows this structure:
 - **test_exercises.py** — Committed (starting with lesson 02). pytest tests that verify each exercise function. Imports from `solution.py` first and falls back to `practice.py` if solution doesn't exist yet, so tests always run and always start red until the learner implements the exercises.
 
 **Important:** When adding or changing exercises, always update both `practice.py` stubs and `test_exercises.py` so all three stay in sync (`EXERCISES.md` → `practice.py` → `test_exercises.py`). Every lesson folder must have `practice.py`, `solution.py`, and (starting with lesson 02) `test_exercises.py`.
+
+## Personal handbook (`notes/` folder)
+
+The `notes/` folder is a gitignored personal handbook where the user saves Python explanations, patterns, and gotchas to reference later. When the user reacts to an explanation with enthusiasm ("save this as a note", "I love this, let's save it", "add this to my handbook"), create a new markdown file in `notes/` following this template:
+
+1. `# Topic name` heading
+2. `## The idiom` — the one-line Python expression they'd actually write
+3. `## What it means` — step-by-step breakdown
+4. `## Why this is the Pythonic way (vs C#)` — comparison to the C# equivalent
+5. `## When to use it` — scenarios where it applies
+6. `## When NOT to use it` — limits and anti-patterns
+7. `## Alternatives and tradeoffs` — usually a table comparing approaches
+
+Also add an entry to `notes/README.md` (the index table) so the new note is discoverable. Notes are gitignored so they stay personal, but the convention is public so future sessions follow the same format.
 
 ## Testing philosophy
 

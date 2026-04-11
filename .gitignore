@@ -28,3 +28,6 @@ Thumbs.db
 
 # Personal exercise solutions — kept local, not committed
 solution.py
+
+# Personal handbook notes — kept local (see notes/README.md)
+notes/

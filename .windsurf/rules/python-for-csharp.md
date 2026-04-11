@@ -33,7 +33,7 @@ Each lesson folder (`01-variables-and-types/`, `02-functions/`, etc.) is self-co
 - `solution.py` — Gitignored. Where the learner writes their own answers. Never committed.
 - `test_exercises.py` — Committed (starting with lesson 02). pytest tests that verify each exercise. Imports from `solution.py` first and falls back to `practice.py`. Tests cover pure functions only.
 
-Other key files: `journal/` folder (learning reflections, one file per session), `LICENSE` (MIT), `.markdownlint.json` (linting rules), `.gitignore`.
+Other key files: `journal/` folder (learning reflections, one file per session), `notes/` folder (gitignored personal handbook — when the user says "save this as a note" after a useful explanation, create a new markdown file there following the template in CLAUDE.md), `LICENSE` (MIT), `.markdownlint.json` (linting rules), `.gitignore`.
 
 ## Tone
 
