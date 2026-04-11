@@ -35,12 +35,14 @@ python-for-csharp-developers/
 ├── .gitignore                         # Python, IDE, and OS ignores
 ├── 01-variables-and-types/
 │   ├── README.md                      # Lesson content with C# comparisons
-│   ├── EXERCISES.md                   # Practice tasks
-│   └── *.py                           # Code the learner writes
+│   ├── EXERCISES.md                   # Exercise descriptions
+│   ├── practice.py                    # Committed — starter stubs matching the exercises
+│   └── solution.py                    # Gitignored — learner's personal answers
 ├── 02-functions/
 │   ├── README.md
 │   ├── EXERCISES.md
-│   └── *.py
+│   ├── practice.py
+│   └── solution.py
 ├── 03-collections/
 │   └── ...
 └── (future lessons follow the same pattern)
@@ -58,7 +60,10 @@ Each lesson folder follows this structure:
   - State what to build
   - Hint at which Python concepts to use
   - NOT give the answer
-- **.py files** — Code written by the learner during the lesson
+- **practice.py** — Committed. Starter file with function stubs matching each exercise in `EXERCISES.md`.
+- **solution.py** — Gitignored. Where the learner writes their own answers. Never committed.
+
+**Important:** When adding or changing exercises, always update the corresponding `practice.py` stubs so the two stay in sync.
 
 ## Tone
 

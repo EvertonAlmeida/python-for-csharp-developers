@@ -27,7 +27,8 @@ Each numbered folder (`01-variables-and-types/`, `02-functions/`, etc.) is a sel
 
 - `README.md` — The lesson itself, with side-by-side C# and Python comparisons.
 - `EXERCISES.md` — Hands-on practice tasks. They state what to build and hint at concepts, but don't give answers.
-- `.py` files — Code the learner writes during the lesson.
+- `practice.py` — Committed. Starter file with function stubs matching each exercise in `EXERCISES.md`. Must stay in sync with the exercises.
+- `solution.py` — Gitignored. Where the learner writes their own answers. Never committed.
 
 Other key files: `journal/` folder (learning reflections, one file per session), `LICENSE` (MIT), `.markdownlint.json` (linting rules), `.gitignore`.
 
