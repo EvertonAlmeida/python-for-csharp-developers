@@ -131,6 +131,10 @@ C# has delegates and `Func<>` for this, but in Python it's just how things work 
 - Functions are values — you can pass them around without special syntax.
 - Keep I/O in `main()` and logic in separate functions — same clean separation you'd do in C#.
 
+## Now practice
+
+Reading is not enough — you need to write the code yourself to make it stick. Head over to [EXERCISES.md](EXERCISES.md) for a set of hands-on tasks covering everything in this lesson. The starter file [practice.py](practice.py) has function stubs ready for you to implement, and [test_exercises.py](test_exercises.py) has pytest tests you can run to verify your work — red-green feedback, no waiting for a review.
+
 ---
 
 Next up: [03-collections](../03-collections/) — lists, dicts, tuples, and how they map to what you know.

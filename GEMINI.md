@@ -60,10 +60,12 @@ python-for-csharp-developers/
 
 Each lesson folder follows this structure:
 
-- **README.md** — The lesson itself. Written in a conversational, human tone. Always includes:
+- **README.md** — The lesson itself. Written in a conversational, human tone. Always includes, in this order:
   - A C# code example showing what the reader already knows
   - The Python equivalent with a clear explanation of differences
-  - Key takeaways at the end
+  - A **Key takeaways** section
+  - A **Now practice** section that links to `EXERCISES.md`, `practice.py`, and (if the lesson has one) `test_exercises.py`, pushing the reader from reading into doing
+  - A **Next up** footer linking to the next lesson
 - **EXERCISES.md** — Hands-on tasks for the reader to practice. Each exercise should:
   - State what to build
   - Hint at which Python concepts to use

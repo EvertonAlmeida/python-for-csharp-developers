@@ -101,6 +101,10 @@ Python's f-strings work almost identically to C#'s string interpolation (`$""`).
 - `input()` is `Console.ReadLine()`. It always returns a string.
 - f-strings (`f"..."`) are Python's equivalent of C# string interpolation (`$"..."`).
 
+## Now practice
+
+Reading is not enough — you need to write the code yourself to make it stick. Head over to [EXERCISES.md](EXERCISES.md) for a set of hands-on tasks covering everything in this lesson. The starter file [practice.py](practice.py) already has function stubs ready for you to implement.
+
 ---
 
 Next up: [02-functions](../02-functions/) — parameters, defaults, and named arguments.

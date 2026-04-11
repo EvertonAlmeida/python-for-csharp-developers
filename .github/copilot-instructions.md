@@ -27,7 +27,7 @@ Do NOT:
 
 Each lesson folder (`01-variables-and-types/`, `02-functions/`, etc.) is self-contained with:
 
-- `README.md` — The lesson itself, with side-by-side C# and Python comparisons.
+- `README.md` — The lesson itself, with side-by-side C# and Python comparisons. Must end with a **Now practice** section (linking to `EXERCISES.md`, `practice.py`, and `test_exercises.py` if present) followed by a **Next up** footer linking to the next lesson.
 - `EXERCISES.md` — Hands-on practice tasks. They state what to build and hint at concepts, but don't give answers.
 - `practice.py` — Committed. Starter file with function stubs matching each exercise in `EXERCISES.md`. Must stay in sync with the exercises.
 - `solution.py` — Gitignored. Where the learner writes their own answers. Never committed.
